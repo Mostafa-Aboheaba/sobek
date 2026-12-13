@@ -22,13 +22,13 @@ const AboutSobek = ({ showImage = true }: AboutSobekProps) => {
               {/* Left Side - Image */}
               <div 
                 ref={imageRef}
-                className={`relative w-full h-[300px] sm:h-[400px] md:h-[500px] rounded-lg overflow-hidden scroll-animate-left ${imageVisible ? 'visible' : ''}`}
+                className={`relative w-full h-[300px] sm:h-[400px] md:h-[500px] rounded-lg overflow-hidden bg-white scroll-animate-left ${imageVisible ? 'visible' : ''}`}
               >
                 <SafeImage
                   src="/images/right-line-containers.png"
                   alt="Shipping containers"
                   fill
-                  className="object-fill rounded-lg"
+                  className="object-contain object-left rounded-lg"
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </div>
